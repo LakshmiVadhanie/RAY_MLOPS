@@ -1,6 +1,6 @@
 Changes Added to Ray Lab:
 
-1. Added R² score calculation alongside MSE in both sequential and parallel training functions
+1. Added R square score calculation alongside MSE in both sequential and parallel training functions
    - train_and_score_model() returns 3 values: (n_estimators, mse, r2) instead of just 2
 
 
